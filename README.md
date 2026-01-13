@@ -277,6 +277,6 @@ This plugin is proprietary software for GoWaste Services.
 ---
 
 **Plugin Name:** GoWaste Booking  
-**Version:** 1.0.0  
-**Author:** Tharani  
+**Version:** 1.1.2  
+**Author:** Om Sekhar Sura 
 **Last Updated:** January 2025

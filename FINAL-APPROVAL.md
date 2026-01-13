@@ -242,10 +242,10 @@ Coverage: 100% of system explained
 | Component | Details |
 |-----------|---------|
 | **Name** | GoWaste Booking |
-| **Version** | 1.1.0 |
+| **Version** | 1.1.2 |
 | **Type** | WordPress Plugin |
 | **License** | GPL v2+ |
-| **Author** | Tharani |
+| **Author** | Om Sekhar Sura |
 | **Status** | Production Ready |
 
 ### Database Specifications

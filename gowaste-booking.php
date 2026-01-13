@@ -4,7 +4,7 @@
  * Plugin Name: GoWaste Booking
  * Description: A booking system for GoWaste services.
  * Version: 1.1.2
- * Author: Tharani
+ * Author: Om Sekhar Sura
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
 */

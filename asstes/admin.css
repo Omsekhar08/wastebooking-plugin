@@ -1,0 +1,176 @@
+/* GoWaste Booking Admin Styles */
+
+.gowaste-stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    flex: 1;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stat-count {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.gowaste-detail-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.gowaste-detail-main h2 {
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+}
+
+.gowaste-detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.gowaste-detail-table th {
+    background: #f5f5f5;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 2px solid #ddd;
+    width: 30%;
+}
+
+.gowaste-detail-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.gowaste-detail-table tr:hover {
+    background: #fafafa;
+}
+
+.gowaste-actions {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.gowaste-actions form {
+    margin-bottom: 15px;
+}
+
+.gowaste-actions label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.gowaste-actions select {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.gowaste-admin-form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.gowaste-admin-form .form-table th {
+    vertical-align: top;
+    padding-top: 20px;
+}
+
+.gowaste-admin-form input[type="text"],
+.gowaste-admin-form input[type="email"],
+.gowaste-admin-form input[type="tel"],
+.gowaste-admin-form input[type="datetime-local"],
+.gowaste-admin-form select,
+.gowaste-admin-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.gowaste-admin-form textarea {
+    min-height: 100px;
+}
+
+.wp-list-table th {
+    background: #f1f1f1;
+    font-weight: bold;
+}
+
+.wp-list-table td {
+    vertical-align: middle;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-confirmed {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-completed {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-cancelled {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.button-link-delete {
+    color: #a00;
+}
+
+.button-link-delete:hover {
+    color: #dc3545;
+}
+
+@media (max-width: 768px) {
+    .gowaste-stats {
+        flex-direction: column;
+    }
+
+    .stat-box {
+        margin-bottom: 10px;
+    }
+
+    .wp-list-table {
+        font-size: 12px;
+    }
+}
